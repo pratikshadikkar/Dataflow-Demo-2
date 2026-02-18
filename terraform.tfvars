@@ -1,0 +1,6 @@
+project_id = "YOUR_PROJECT_ID"
+region = "us-central1"
+raw_bucket = "raw-doc-bucket"
+embedding_bucket = "embedding-output-bucket"
+topic_name = "gcs-upload-topic"
+dataflow_template_path = "gs://YOUR_BUCKET/templates/embedding.json"
